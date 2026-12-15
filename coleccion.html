@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colección | ZONA 477</title>
+  <meta name="description" content="Conoce los sneakers Malecón, Fórum y Arco de ZONA 477.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav contenedor">
+      <a href="index.html" class="logo">ZONA <span class="acento">477</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <ul class="menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="coleccion.html">Colección</a></li>
+        <li><a href="nosotros.html">Nosotros y contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Catálogo -->
+    <section class="seccion gris">
+      <div class="contenedor">
+        <p class="eyebrow">Colección 2026</p>
+        <h1>La colección</h1>
+        <p class="lead">Tres modelos, una misma ciudad. Cada sneaker lleva el nombre de un lugar de León.</p>
+
+        <div class="tres">
+          <article class="producto revelar">
+            <div class="foto"><img src="img/malecon.svg" alt="Sneaker Malecón: low-top blanco con detalles naranjas"></div>
+            <div class="info">
+              <h3>Malecón</h3>
+              <p>Low-top de piel blanca con detalles naranjas. Suela ligera de caucho.</p>
+              <p class="tallas">Tallas 23 a 30</p>
+              <p class="precio">$1,490 MXN</p>
+            </div>
+          </article>
+          <article class="producto revelar">
+            <div class="foto"><img src="img/forum.svg" alt="Sneaker Fórum: high-top negro con detalles naranjas"></div>
+            <div class="info">
+              <h3>Fórum</h3>
+              <p>High-top negro de piel y gamuza, inspirado en la vida nocturna y los conciertos.</p>
+              <p class="tallas">Tallas 23 a 30</p>
+              <p class="precio">$1,690 MXN</p>
+            </div>
+          </article>
+          <article class="producto revelar">
+            <div class="foto"><img src="img/arco.svg" alt="Sneaker Arco: chunky gris con suela alta"></div>
+            <div class="info">
+              <h3>Arco</h3>
+              <p>Sneaker chunky gris con suela alta, inspirado en el Arco de la Calzada.</p>
+              <p class="tallas">Tallas 23 a 30</p>
+              <p class="precio">$1,790 MXN</p>
+            </div>
+          </article>
+        </div>
+        <p class="nota">Precios ilustrativos con fines académicos.</p>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section class="seccion oscuro">
+      <div class="contenedor dos revelar">
+        <div>
+          <p class="eyebrow">Tips ZONA 477</p>
+          <h2>Cuida tus sneakers</h2>
+          <p class="lead">Unos buenos tenis duran más si los cuidas bien. Mira este video con consejos para mantenerlos limpios y como nuevos.</p>
+        </div>
+        <div class="video">
+          <!--
+            PARA PONER EL VIDEO:
+            1. Elige un video en YouTube (por ejemplo, "cómo limpiar tenis blancos").
+            2. Copia el código que va después de "v=" en el enlace.
+               Ejemplo: https://www.youtube.com/watch?v=ABC123xyz  →  ABC123xyz
+            3. Borra el <div class="aviso"> de abajo y quita los signos de comentario del <iframe>,
+               cambiando TU_CODIGO por ese código.
+          -->
+          <div class="aviso">Aquí va el video de YouTube.<br>Revisa las instrucciones en coleccion.html</div>
+          <!-- <iframe src="https://www.youtube.com/embed/TU_CODIGO" title="Cómo cuidar tus sneakers" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <span class="logo">ZONA <span class="acento">477</span></span>
+      <span>Tu ciudad, tus pasos. · León, Guanajuato · <span class="anio">2026</span></span>
+      <span>Marca ficticia con fines académicos</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
